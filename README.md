@@ -1,5 +1,4 @@
 # Wine Quality Prediction
-
 A Machine Learning project for predicting whether wine
 quality is GOOD or BAD.
 

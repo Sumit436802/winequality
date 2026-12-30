@@ -1,1 +1,18 @@
-
+{
+  "selected_model": "Extra Trees",
+  "threshold": 0.50,
+  "test_accuracy": 0.9039,
+  "balanced_accuracy": 0.7871,
+  "precision_good": 0.6667,
+  "recall_good": 0.625,
+  "f1_good": 0.6452,
+  "roc_auc": 0.8972,
+  "pr_auc": 0.7424,
+  "confusion_matrix": [
+    [187, 10],
+    [12, 20]
+  ],
+  "dataset_rows": 1143,
+  "training_rows": 914,
+  "testing_rows": 229
+}

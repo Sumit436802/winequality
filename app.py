@@ -18,7 +18,7 @@ FEATURES = [
     "free_sulfur_dioxide",
     "total_sulfur_dioxide",
     "density",
-    "pH",
+    "ph",
     "sulphates",
     "alcohol"
 ]
